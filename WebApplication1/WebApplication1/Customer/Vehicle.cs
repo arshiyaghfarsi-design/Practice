@@ -1,6 +1,6 @@
 ﻿namespace WebApplication1.Customer
 {
-    public class Vehicle
+    public class Vehicle : Datatable
     {
         public int VehicleId { get; set; }
         public string? VehivleName { get; set; }

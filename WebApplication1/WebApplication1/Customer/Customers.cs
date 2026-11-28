@@ -1,4 +1,6 @@
-﻿namespace WebApplication1.Customer
+﻿using WebApplication1.Interfaces;
+
+namespace WebApplication1.Customer
 {
     public class Customers
     {
