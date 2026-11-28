@@ -1,6 +1,6 @@
 ﻿namespace WebApplication1.Customer
 {
-    public class serviceJob
+    public class ServiceJob
     {
         public int Id { get; set; }
         public int VehicleId { get; set; }
