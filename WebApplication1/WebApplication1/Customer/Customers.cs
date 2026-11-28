@@ -1,6 +1,6 @@
 ﻿namespace WebApplication1.Customer
 {
-    public class Customer
+    public class Customers
     {
         public int Id { get; set; }
         public string? CustomerFirstName { get; set; }

@@ -6,7 +6,7 @@
         public string? VehivleName { get; set; }
         public string? VehicleMake { get; set; }
         public int CustomerId { get; set; }
-        public Customer? Customer { get; set; }
-        public List<serviceJob>? serviceJobs { get; set; }
+        public Customers? Customer { get; set; }
+        public List<ServiceJob>? serviceJobs { get; set; }
     }
 }

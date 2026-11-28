@@ -12,7 +12,16 @@ namespace WebApplication1.Controllers
         {
             return View();
 
-            
+            var vehicle = new Vehicle();
+            vehicle.VehicleId = 1;
+            vehicle.VehicleMake = "BMW";
+            vehicle.VehivleName = "M3";
+            var customer = new Customers();
+            customer.CustomerFirstName = "User1";
+            customer.CustomerLastName = "User1 Last Name";
+            var ServiceJob = new ServiceJob();
+            ServiceJob.Id = 1;
+            ServiceJob.ServiceStatus = Status.Finished;   
         }
 
         public IActionResult Privacy()
