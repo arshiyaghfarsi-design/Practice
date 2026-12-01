@@ -7,5 +7,7 @@
         Finished,
         Blocked,
         Paid,
+        InProgress,
+        Ready
     }
 }
