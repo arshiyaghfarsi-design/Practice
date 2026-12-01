@@ -44,6 +44,8 @@ namespace WebApplication1.Controllers
 
         public IActionResult Index()
         {
+            GenerataData();
+
             var vehicleYear = Vehicles.Where(x => x.VehivleYear < 2024);
             var customerAge = Customers.Where(x => x.Age > 18);
             var customerHasVehivle = Customers.Where(x => x.Vehicles.Count() > 0);
@@ -52,7 +54,6 @@ namespace WebApplication1.Controllers
             var selectValuesOfServiceJob = ServiceJobs.Select(x => new { x.Id, x.ServiceStatus });
             var selectVehicles = Vehicles.Skip(15).Take(25);
 
-            GenerataData();
             return View();
         }
 
